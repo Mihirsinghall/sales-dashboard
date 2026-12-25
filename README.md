@@ -2,6 +2,7 @@
 
 An interactive sales analytics project built with Python, Pandas, Plotly and Streamlit. It analyzes four years of Superstore sales data (2014-2017) and turns it into a dashboard with filters, KPI cards, charts and downloadable reports.
 
+**Live demo:** [Open the dashboard](https://sales-dashboard-qoinrhvr5hkurpghgxqzqt.streamlit.app)
 ![Dashboard top](screenshots/dashboard-top.png)
 ![Dashboard middle](screenshots/dashboard-middle.png)
 ![Dashboard bottom](screenshots/dashboard-bottom.png)
